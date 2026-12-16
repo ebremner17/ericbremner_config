@@ -3,6 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
+    - node.type.eb_blog
     - taxonomy.vocabulary.tags
   module:
     - contextual
@@ -25,9 +26,11 @@ permissions:
   - 'access files overview'
   - 'access navigation'
   - 'administer url aliases'
+  - 'create eb_blog content'
   - 'create terms in tags'
   - 'create url aliases'
   - 'delete own files'
+  - 'edit own eb_blog content'
   - 'edit terms in tags'
   - 'revert all revisions'
   - 'view all revisions'

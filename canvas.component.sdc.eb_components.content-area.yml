@@ -1,6 +1,6 @@
 uuid: 64d70349-2c8e-4cdb-a81f-8dffe0b9dc58
 langcode: en
-status: true
+status: false
 dependencies:
   module:
     - eb_components

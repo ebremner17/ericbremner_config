@@ -9,9 +9,52 @@ dependencies:
     - eb_components
     - options
     - text
-active_version: 7a2054e29709d46e
+active_version: db57c8dd79e0f50e
 versioned_properties:
   active:
+    settings:
+      prop_field_definitions:
+        title:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Section title'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        heading_level:
+          required: false
+          field_type: list_string
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {  }
+          field_widget: options_select
+          default_value:
+            -
+              value: h3
+          expression: ℹ︎list_string␟value
+          derived_schema_metadata: {  }
+        html:
+          required: false
+          field_type: text_long
+          field_storage_settings: {  }
+          field_instance_settings:
+            allowed_formats:
+              - eb_raw_html
+          field_widget: text_textarea
+          default_value:
+            -
+              value: '<p>HTML content.</p>'
+              format: eb_raw_html
+          expression: ℹ︎text_long␟processed
+          derived_schema_metadata: {  }
+    fallback_metadata:
+      slot_definitions: {  }
+  7a2054e29709d46e:
     settings:
       prop_field_definitions:
         title:
