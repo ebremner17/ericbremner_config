@@ -1,0 +1,21 @@
+uuid: 1f31f19c-9d06-4c98-b3fe-44cda275780a
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: MggD6902LA7-w9ha1W6cq-_ClEe2Pk0-zc2HeyMWekE
+id: eb_mcp
+name: eb_mcp
+description: 'Create blog posts, upload images and read the parenting schedule through Claude.'
+grant_types:
+  authorization_code:
+    status: true
+    description: 'Lets Claude act for you on ericbremner.ca: create blog posts, upload images and read the parenting schedule.'
+  refresh_token:
+    status: true
+    description: ''
+umbrella: false
+parent: ''
+granularity_id: role
+granularity_configuration:
+  role: eb_mcp_client

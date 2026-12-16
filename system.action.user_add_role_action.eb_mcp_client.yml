@@ -1,0 +1,14 @@
+uuid: c3a75e91-df3b-4605-b856-d9ac39afafb0
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.eb_mcp_client
+  module:
+    - user
+id: user_add_role_action.eb_mcp_client
+label: 'Add the MCP client (Claude) role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: eb_mcp_client

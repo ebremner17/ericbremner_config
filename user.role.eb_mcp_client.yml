@@ -1,0 +1,26 @@
+uuid: 376d72a2-e724-460f-95a5-2af60cb8e152
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.image
+    - node.type.eb_blog
+  module:
+    - eb_mcp
+    - media
+    - node
+    - parenting_schedule
+    - system
+_core:
+  default_config_hash: IOYEFWKNKnBhWnvfj0f51z0B4PwSWBB8G_fLO2MQudc
+id: eb_mcp_client
+label: 'MCP client (Claude)'
+weight: 10
+is_admin: false
+permissions:
+  - 'access content'
+  - 'access parenting schedule'
+  - 'create eb_blog content'
+  - 'create image media'
+  - 'use eb mcp'
+  - 'view media'

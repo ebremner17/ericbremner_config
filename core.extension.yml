@@ -11,6 +11,7 @@ module:
   canvas: 0
   ckeditor5: 0
   config: 0
+  consumers: 0
   contextual: 0
   crop: 0
   datetime: 0
@@ -19,6 +20,7 @@ module:
   eb_blog: 0
   eb_components: 0
   eb_config: 0
+  eb_mcp: 0
   editor: 0
   field: 0
   field_ui: 0
@@ -45,6 +47,7 @@ module:
   path_alias: 0
   school_schedule: 0
   serialization: 0
+  simple_oauth: 0
   system: 0
   taxonomy: 0
   text: 0

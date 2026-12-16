@@ -1,0 +1,14 @@
+uuid: a25e41ac-ba8a-45b1-a272-097016dc6930
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.eb_mcp_client
+  module:
+    - user
+id: user_remove_role_action.eb_mcp_client
+label: 'Remove the MCP client (Claude) role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: eb_mcp_client
