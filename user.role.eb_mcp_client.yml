@@ -6,7 +6,6 @@ dependencies:
     - media.type.image
     - node.type.eb_blog
   module:
-    - eb_mcp
     - media
     - node
     - parenting_schedule
@@ -22,5 +21,4 @@ permissions:
   - 'access parenting schedule'
   - 'create eb_blog content'
   - 'create image media'
-  - 'use eb mcp'
   - 'view media'
